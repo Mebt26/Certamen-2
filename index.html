@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelLab</title>
+    <link rel="stylesheet" href="diseño.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Calculadora de Presupuesto de Marketing</h1>
+        <p>Agencia PixelLab</p>
+
+        <form id="marketingForm">
+            <div class="grupo">
+                <label for="cliente">Nombre del cliente:</label>
+                <input type="text" id="cliente" placeholder="ingrese nombre">
+            </div>
+
+            <div class="grupo">
+                <label for="presupuesto">Presupuesto mensual total (CLP):</label>
+                <input type="number" id="presupuesto" placeholder="ingrese presupuesto">
+            </div>
+
+            <div class="channels-header">
+                <span>Canal</span>
+                <span>Porcentaje</span>
+                <span>CPC (CLP)</span>
+            </div>
+
+            <div class="channel-row">
+                <input type="text" class="nombre" value="Google Ads" readonly>
+                <input type="number" class="porcentaje" placeholder="%">
+                <input type="number" class="cpc" placeholder="CPC">
+            </div>
+            <div class="channel-row">
+                <input type="text" class="nombre" value="Facebook Ads" readonly>
+                <input type="number" class="porcentaje" placeholder="%">
+                <input type="number" class="cpc" placeholder="CPC">
+            </div>
+            <div class="channel-row">
+                <input type="text" class="nombre" value="Instagram Ads" readonly>
+                <input type="number" class="porcentaje" placeholder="%">
+                <input type="number" class="cpc" placeholder="CPC">
+            </div>
+            <div class="channel-row">
+                <input type="text" class="nombre" value="TikTok Ads" readonly>
+                <input type="number" class="porcentaje" placeholder="%">
+                <input type="number" class="cpc" placeholder="CPC">
+            </div>
+            <div class="channel-row">
+                <input type="text" class="nombre" value="Email Marketing" readonly>
+                <input type="number" class="porcentaje" placeholder="%">
+                <input type="number" class="cpc" placeholder="CPC">
+            </div>
+
+            <div id="errorMessages" class="error-container"></div>
+
+            <button type="button" id="btnCalcular">Calcular distribución</button>
+
+            <div id="resultsArea" class="results-container">
+                </div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
